@@ -1,0 +1,51 @@
+{
+  "mcpServers": {
+    "aws-iot-core": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-aws-iot"],
+      "env": {
+        "AWS_REGION": "us-east-1",
+        "AWS_IOT_ENDPOINT": "your-iot-endpoint.iot.us-east-1.amazonaws.com"
+      }
+    },
+    "azure-iot-hub": {
+      "command": "python",
+      "args": ["-m", "mcp_server_azure_iot"],
+      "env": {
+        "AZURE_IOT_HUB_CONNECTION_STRING": "your-connection-string"
+      }
+    },
+    "gcp-cloud-iot": {
+      "command": "python",
+      "args": ["-m", "mcp_server_gcp_iot"],
+      "env": {
+        "GCP_PROJECT_ID": "your-project-id",
+        "GCP_REGION": "us-central1"
+      }
+    },
+    "raspberry-pi-local": {
+      "command": "python",
+      "args": ["-m", "mcp_server_raspberry_pi"],
+      "env": {
+        "PI_HOST": "192.168.1.8",
+        "PI_USER": "luckypi",
+        "MQTT_BROKER": "localhost"
+      }
+    },
+    "telegram": {
+      "command": "python",
+      "args": ["-m", "mcp_server_telegram"],
+      "env": {
+        "TELEGRAM_BOT_TOKEN": "YOUR_TELEGRAM_BOT_TOKEN"
+      }
+    },
+    "picoclaw": {
+      "command": "python",
+      "args": ["-m", "mcp_server_picoclaw"],
+      "env": {
+        "SERIAL_PORT": "/dev/serial0",
+        "BAUD_RATE": "115200"
+      }
+    }
+  }
+}

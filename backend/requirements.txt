@@ -1,0 +1,4 @@
+aiocron>=1.8
+aiohttp>=3.9.0
+pyserial>=3.5
+python-telegram-bot>=20.0
